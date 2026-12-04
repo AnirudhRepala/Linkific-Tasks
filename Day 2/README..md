@@ -15,9 +15,9 @@
 
 This project focuses on manual testing of the Login and Registration modules of a sample web application.
 
-The objective is to identify functional issues, validate input fields, verify application behaviour, and ensure that the application works according to the defined requirements.
+The objective is to identify functional issues, validate input fields, verify application behaviour and ensure that the application works according to the defined requirements.
 
-The project includes test case preparation, test scenario documentation, and requirements traceability.
+The project includes test case preparation, test scenario documentation and requirements traceability.
 
 ## 2. Project Objectives
 
@@ -26,7 +26,7 @@ The project includes test case preparation, test scenario documentation, and req
 - Prepare detailed test cases with clear steps and expected results.
 - Validate mandatory fields and input restrictions.
 - Verify error handling and security-related behaviour.
-- Maintain traceability between requirements, test scenarios, and test cases.
+- Maintain traceability between requirements, test scenarios and test cases.
 - Organise testing documentation in a structured format.
 
 ## 3. Project Deliverables
@@ -95,7 +95,7 @@ Example:
 - Username: valid registered email address
 - Password: valid account password
 
-Use appropriate test accounts and avoid including real users' passwords or sensitive information in test documentation.
+Use appropriate test accounts and avoid including real users passwords or sensitive information in test documentation.
 
 ### 4.6 Expected Result
 
@@ -168,8 +168,6 @@ Before executing test cases:
 7. Update the execution status.
 8. Report defects for failed test cases with clear reproduction steps and supporting evidence.
 
-**Important:** Test cases prepared in this project are documentation deliverables. Their execution status should remain Not Executed until the corresponding tests have actually been performed.
-
 ## 8. Defect Reporting Guidelines
 
 When an issue is identified during testing, it should be documented with the following details:
@@ -194,16 +192,12 @@ A defect report should contain enough information for the development team to re
 | Google Sheets | Test case documentation and tracking |
 | Google Docs | Test scenario and RTM documentation |
 | Web Browser | Application access and manual testing |
-| GitHub (if used) | Project documentation and version control |
+| GitHub  | Project documentation and version control |
 
 ## 10. Conclusion
 
 This project demonstrates the preparation and organisation of manual testing documentation for Login and Registration modules.
 
-It provides practical exposure to writing test cases, identifying test scenarios, maintaining requirement traceability, and following standard test documentation practices.
-
-The documentation can be extended with actual test execution results, defect reports, and additional testing modules as the project progresses.
-
----
+It provides practical exposure to writing test cases, identifying test scenarios, maintaining requirement traceability and following standard test documentation practices.
 
 **End of README**
