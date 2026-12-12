@@ -18,6 +18,15 @@ A Scrum project named **QA Testing Project** was created to practice Jira's issu
   - In Review
   - Done
 
+## Jira Issue Types
+
+1. **Bug:** Used to report defects or unexpected behavior found during software testing.
+2. **Story:** Represents a user requirement or feature, usually written from the user's perspective.
+3. **Task:** Used to track general work or activities that need to be completed.
+4. **Sub-task:** A smaller piece of work created under a parent issue, such as a Story, Task or Bug.
+
+These issue types help organize development and testing work and make project tracking easier
+
 ## Bug Reporting and Tracking
 
 Created 20 simulated bug reports in Jira to practice bug logging and tracking.
