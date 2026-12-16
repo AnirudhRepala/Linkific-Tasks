@@ -29,6 +29,20 @@ The scripts demonstrate basic browser automation and interaction with common web
 12. **Links** - Clicks the Signup / Login link and verifies the login page appears
 13. **Images** - Finds the first product image and verifies that it is displayed on webpage
 
+## Locators Used
+The Selenium scripts demonstrate the following locator strategies:
+
+1. **ID** – Used to locate elements by their ID
+2. **NAME** – Used to locate elements by their name attribute
+3. **CLASS_NAME** – Used to locate elements by class name
+4. **TAG_NAME** – Used to locate elements by HTML tag
+5. **LINK_TEXT** – Used to locate links by their visible text
+6. **PARTIAL_LINK_TEXT** – Used to locate links using partial visible text
+7. **CSS_SELECTOR** – Used to locate elements using CSS selectors
+8. **XPATH** – Used to locate elements using XPath expressions
+
+These locators were practiced through login, registration, search, dropdown, checkbox, radio button, link and image interactions
+
 ## Execution
 
 Run each Python script separately from the terminal:
