@@ -2,7 +2,7 @@
 
 ## Overview
 
-This project contains 10 beginner-level automation scripts created using Python and Selenium WebDriver
+This project contains 13 beginner-level automation scripts created using Python and Selenium WebDriver
 
 The scripts demonstrate basic browser automation and interaction with common web elements
 
@@ -25,6 +25,9 @@ The scripts demonstrate basic browser automation and interaction with common web
 8. **Dropdown** – Selects an option from a dropdown
 9. **Checkbox** – Selects a checkbox and verifies its selection
 10. **Radio Button** – Selects the Yes radio button and verifies the result
+11. **Registration** - Opens up the signup page and attempts to submit the registration form
+12. **Links** - Clicks the Signup / Login link and verifies the login page appears
+13. **Images** - Finds the first product image and verifies that it is displayed on webpage
 
 ## Execution
 
@@ -38,7 +41,7 @@ Replace the filename to execute another script.
 
 ## Execution Results
 
-All 10 scripts were executed individually during practice, the scripts displayed their respective success messages after the checks completed.
+All 13 scripts were executed individually during practice, 11 passed while 2(Logout and Registration) did not pass the verification.
 
 ## Learning Outcomes
 
