@@ -1,0 +1,54 @@
+# Day 12 – Selenium WebDriver Basics
+
+## Overview
+
+This project contains 10 beginner-level automation scripts created using Python and Selenium WebDriver
+
+The scripts demonstrate basic browser automation and interaction with common web elements
+
+## Tools and Technologies
+
+- Python 3
+- Selenium WebDriver
+- Google Chrome
+- Visual Studio Code
+
+## Test Scripts
+
+1. **Valid Login** – Automates login using valid credentials
+2. **Invalid Login** – Tests login with incorrect credentials
+3. **Empty Login** – Checks login behavior with empty fields
+4. **Logout** – Automates the logout process
+5. **Add to Cart** – Adds a product to the shopping cart and verifies the cart badge
+6. **Remove from Cart** – Removes a product and checks that the cart badge disappears
+7. **Product Search** – Opens the products page and performs a basic search-related check
+8. **Dropdown** – Selects an option from a dropdown
+9. **Checkbox** – Selects a checkbox and verifies its selection
+10. **Radio Button** – Selects the Yes radio button and verifies the result
+
+## Execution
+
+Run each Python script separately from the terminal:
+
+```
+python3 test_01_valid_login.py
+```
+
+Replace the filename to execute another script.
+
+## Execution Results
+
+All 10 scripts were executed individually during practice, the scripts displayed their respective success messages after the checks completed.
+
+## Learning Outcomes
+
+- Launching and closing browsers using Selenium
+- Locating web elements using different locators
+- Performing clicks and entering text
+- Working with dropdowns, checkboxes and radio buttons
+- Using basic assertions to verify test results
+- Running Python automation scripts from the terminal
+
+## Conclusion
+
+This exercise provided practical experience with Selenium WebDriver basics and helped build an understanding of automating common web application interactions.
