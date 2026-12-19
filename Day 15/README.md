@@ -113,7 +113,7 @@ Day 15/
 └── README.md
 ```
 
-## 11. Conclusion
+## Conclusion
 
 Performance testing was performed using Apache JMeter across five different scenarios. The results were collected and analysed using response time, throughput, standard deviation, and error percentage.
 
