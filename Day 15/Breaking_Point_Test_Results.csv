@@ -1,0 +1,3 @@
+Label,# Samples,Average,Min,Max,Std. Dev.,Error %,Throughput,Received KB/sec,Sent KB/sec,Avg. Bytes
+JSONPlaceholder Posts API,50,447,372,554,59.09,0.000%,4.90436,136.74,0.65,28550.0
+TOTAL,50,447,372,554,59.09,0.000%,4.90436,136.74,0.65,28550.0

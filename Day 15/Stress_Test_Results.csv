@@ -1,0 +1,3 @@
+Label,# Samples,Average,Min,Max,Std. Dev.,Error %,Throughput,Received KB/sec,Sent KB/sec,Avg. Bytes
+Basic Load Test,15,535,360,1448,263.53,0.000%,.03429,0.96,0.00,28549.9
+TOTAL,15,535,360,1448,263.53,0.000%,.03429,0.96,0.00,28549.9
