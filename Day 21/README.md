@@ -1,23 +1,26 @@
 
 # Day 21 – Test Data Management and Synthetic Data
 
-## 1. Introduction
+## Introduction
+
 Test Data Management (TDM) is the process of creating, organizing, maintaining and managing test data required for software testing.
 
 It ensures that testers have suitable data to validate application functionality without exposing real customer information.
 
-## 2. Objectives
-- Generate realistic test data.
-- Create reusable synthetic datasets.
-- Protect sensitive information through data masking.
-- Organize test data for easy access and reuse.
-- Support manual, API, database and automation testing.
+## Objectives
+
+- Generate realistic test data using Python Faker
+- Create reusable synthetic datasets
+- Protect sensitive information through data masking
+- Generate different categories of test data
+- Organize test data in CSV, JSON and SQL formats
+- Generate large datasets for testing purposes
 
 ## 3. Test Data Generation
 
-Python Faker was used to generate realistic synthetic customer information.
+Python Faker was used to generate realistic synthetic customer information
 
-The generated customer dataset contains:
+The customer dataset contains:
 - Customer ID
 - Name
 - Email
@@ -28,9 +31,11 @@ The generated customer dataset contains:
 
 **Output:** `synthetic_customers.csv`
 
+The script successfully generated 10 synthetic customer records
+
 ## 4. Synthetic Dataset Creation
 
-Three additional datasets were generated:
+Additional datasets were generated for users, products and orders
 
 | Dataset | Records | Purpose |
 |---|---:|---|
@@ -38,7 +43,7 @@ Three additional datasets were generated:
 | Products | 10 | Product and price validation |
 | Orders | 20 | Order-related testing |
 
-Generated files:
+**Generated files:**
 - `synthetic_users.csv`
 - `synthetic_products.csv`
 - `synthetic_orders.csv`
@@ -47,52 +52,98 @@ Generated files:
 
 ## 5. Data Masking
 
-Data masking hides sensitive information while preserving a usable data format.
+Data masking hides sensitive information while preserving a usable data format
 
 Examples implemented:
+
 - Name masking: `Anirudh` → `A******`
 - Email masking: `anirudh@example.com` → `a******@example.com`
 - Phone masking: `9876543210` → `******3210`
 
 **Script:** `data_masking.py`
 
-## 6. Test Data Organization Structure
+## 6. Test Data Categories
 
-The Day 21 folder contains:
+Different categories of test data were created to represent common testing scenarios
 
+- **Valid data:** Contains acceptable input values
+- **Invalid data:** Contains incorrect or unacceptable input values
+- **Boundary data:** Tests minimum and maximum input values
+- **Edge-case data:** Includes unusual values such as whitespace and NULL
+- **Duplicate data:** Represents repeated records
+
+**Script:** `test_data_categories.py`
+
+## 7. Large Synthetic Dataset Generation
+
+A larger customer dataset was generated to demonstrate test data generation at scale
+
+- Generated 10,000 synthetic customer records
+- Stored the generated records in CSV format
+- Verified the record count using the terminal
+
+**Script:** `generate_large_dataset.py`
+
+**Output:** `large_synthetic_customers.csv`
+
+## 8. Test Data Organization Structure
+
+The Day 21 folder contains the following files:
+
+### Python Scripts
 - `generate_test_data.py`
 - `generate_datasets.py`
 - `data_masking.py`
+- `test_data_categories.py`
+- `generate_large_dataset.py`
+
+### CSV Datasets
 - `synthetic_customers.csv`
 - `synthetic_users.csv`
 - `synthetic_products.csv`
 - `synthetic_orders.csv`
-- `README.md`
+- `large_synthetic_customers.csv`
 
-Organization practices:
-- Keep test data separate from application code.
-- Use synthetic data instead of real customer data.
-- Store reusable datasets in CSV format.
-- Maintain separate scripts for generation and masking.
-- Keep project files organized in GitHub.
+### JSON Dataset
+- `synthetic_data.json`
 
-## 7. Tools and Technologies
+### SQL Dataset
+- `test_data.sql`
+
+The JSON file contains representative sample records for users, products and orders
+
+The SQL file provides sample table definitions, relationships and INSERT statements for users, products and orders. It is a prepared SQL seed-data example and was not executed as part of this exercise.
+
+## 9. Tools and Technologies
+
 - Python
 - Faker library
 - CSV module
+- JSON format
+- SQL
 - Visual Studio Code
 - Git and GitHub
 
-## 8. Validation Results
-- Successfully generated 10 synthetic customer records.
-- Successfully generated 10 users, 10 products and 20 orders.
-- Verified the generated CSV datasets.
-- Executed data masking functions for names, emails and phone numbers.
-- Confirmed that the generated files were available in the project folder.
+## 10. Validation Results
 
-## 9. Conclusion
+- Successfully generated 10 synthetic customer records
+- Successfully generated 10 users, 10 products and 20 orders
+- Verified the generated CSV datasets
+- Executed data masking functions for names, emails and phone numbers
+- Generated and verified a large dataset containing 10,000 customer records
+- Created and reviewed the test-data category examples
+- Created a representative JSON dataset
+- Prepared a SQL file containing sample table definitions and records
+- Confirmed that the generated files were available in the project folder
 
-Test Data Management helps testers create, organize and reuse suitable test data while protecting sensitive information.
+## 11. Conclusion
 
-This exercise demonstrated synthetic data generation using Python Faker, CSV dataset creation, basic data masking and test data organization.
+This exercise demonstrated Test Data Management using Python Faker, synthetic dataset generation, data masking, test-data categorization and organization of data in CSV, JSON and SQL formats.
+
+These practices help testers create, organize and reuse suitable test data while protecting sensitive information.
+
+
+
+
+
 
