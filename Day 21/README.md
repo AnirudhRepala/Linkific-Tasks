@@ -16,7 +16,7 @@ It ensures that testers have suitable data to validate application functionality
 - Organize test data in CSV, JSON and SQL formats
 - Generate large datasets for testing purposes
 
-## 3. Test Data Generation
+## Test Data Generation
 
 Python Faker was used to generate realistic synthetic customer information
 
@@ -33,7 +33,7 @@ The customer dataset contains:
 
 The script successfully generated 10 synthetic customer records
 
-## 4. Synthetic Dataset Creation
+## Synthetic Dataset Creation
 
 Additional datasets were generated for users, products and orders
 
@@ -50,7 +50,7 @@ Additional datasets were generated for users, products and orders
 
 **Script:** `generate_datasets.py`
 
-## 5. Data Masking
+## Data Masking
 
 Data masking hides sensitive information while preserving a usable data format
 
@@ -62,7 +62,7 @@ Examples implemented:
 
 **Script:** `data_masking.py`
 
-## 6. Test Data Categories
+## Test Data Categories
 
 Different categories of test data were created to represent common testing scenarios
 
@@ -74,7 +74,7 @@ Different categories of test data were created to represent common testing scena
 
 **Script:** `test_data_categories.py`
 
-## 7. Large Synthetic Dataset Generation
+## Large Synthetic Dataset Generation
 
 A larger customer dataset was generated to demonstrate test data generation at scale
 
@@ -86,7 +86,7 @@ A larger customer dataset was generated to demonstrate test data generation at s
 
 **Output:** `large_synthetic_customers.csv`
 
-## 8. Test Data Organization Structure
+## Test Data Organization Structure
 
 The Day 21 folder contains the following files:
 
@@ -114,7 +114,7 @@ The JSON file contains representative sample records for users, products and ord
 
 The SQL file provides sample table definitions, relationships and INSERT statements for users, products and orders. It is a prepared SQL seed-data example and was not executed as part of this exercise.
 
-## 9. Tools and Technologies
+## Tools and Technologies
 
 - Python
 - Faker library
@@ -124,7 +124,7 @@ The SQL file provides sample table definitions, relationships and INSERT stateme
 - Visual Studio Code
 - Git and GitHub
 
-## 10. Validation Results
+## Validation Results
 
 - Successfully generated 10 synthetic customer records
 - Successfully generated 10 users, 10 products and 20 orders
@@ -136,7 +136,7 @@ The SQL file provides sample table definitions, relationships and INSERT stateme
 - Prepared a SQL file containing sample table definitions and records
 - Confirmed that the generated files were available in the project folder
 
-## 11. Conclusion
+## Conclusion
 
 This exercise demonstrated Test Data Management using Python Faker, synthetic dataset generation, data masking, test-data categorization and organization of data in CSV, JSON and SQL formats.
 
