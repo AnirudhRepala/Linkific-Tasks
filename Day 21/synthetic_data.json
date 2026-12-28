@@ -1,0 +1,56 @@
+{
+  "users": [
+    {
+      "user_id": 1,
+      "name": "Michael Chapman",
+      "email": "stacy78@example.com"
+    },
+    {
+      "user_id": 2,
+      "name": "Holly Jackson",
+      "email": "lsanford@example.org"
+    },
+    {
+      "user_id": 3,
+      "name": "Benjamin May",
+      "email": "xpotter@example.net"
+    }
+  ],
+  "products": [
+    {
+      "product_id": 1,
+      "product_name": "Win",
+      "price": 2292.82
+    },
+    {
+      "product_id": 2,
+      "product_name": "Just",
+      "price": 2338.82
+    },
+    {
+      "product_id": 3,
+      "product_name": "Safe",
+      "price": 3503.25
+    }
+  ],
+  "orders": [
+    {
+      "order_id": 1,
+      "user_id": 5,
+      "product_id": 10,
+      "quantity": 5
+    },
+    {
+      "order_id": 2,
+      "user_id": 7,
+      "product_id": 9,
+      "quantity": 5
+    },
+    {
+      "order_id": 3,
+      "user_id": 4,
+      "product_id": 6,
+      "quantity": 1
+    }
+  ]
+}
